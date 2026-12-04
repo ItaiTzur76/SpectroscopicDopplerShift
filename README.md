@@ -6,9 +6,9 @@ This work has also been published as an academic paper in the [Astronomische Nac
 
 ### Target audience
 The target audience of this repository is anyone who:
-1. Plans to research small Solar-system bodies to estimate their orbits and is considering what kinds of observations can reduce errors in their orbit estimation. (The [Thesis/](Thesis) subfolder would be relevant; see Repository Structure below for further info.)
-2. Wants to review the original output on which the academic paper mentioned above is based. (The [Results/](Results) subfolder would be relevant; see Repository Structure below for further info.)
-3. Wants to reproduce the simulation process for other small Solar-system bodies. (The [src/](src) subfolder would be relevant; see Repository Structure below for further info.)
+1. Plans to research small Solar-system bodies to estimate their orbits and is considering what kinds of observations can reduce errors in their orbit estimation. (The [Thesis/](Thesis) subfolder would be relevant; see *Repository Structure* below for further info.)
+2. Wants to review the original output on which the academic paper mentioned above is based. (The [Results/](Results) subfolder would be relevant; see *Repository Structure* below for further info.)
+3. Wants to reproduce the simulation process for other small Solar-system bodies. (The [src/](src) subfolder would be relevant; see *Repository Structure* below for further info.)
 
 ## Repository Structure
 This section contains a description of the contents of the folders in this repository; originally everything (calculations and results) was in a single folder, but I broke it into subfolders here for clarity:
